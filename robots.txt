@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://planotreeguys.com/sitemap.xml
